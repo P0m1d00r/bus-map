@@ -1,6 +1,13 @@
-import { pgTable, serial, text } from 'drizzle-orm/pg-core'
+import { bigint, doublePrecision, pgEnum, pgTable, text } from 'drizzle-orm/pg-core'
 
-export const users = pgTable('users', {
-  id: serial('id').primaryKey(),
-  uname: text('uname').notNull(),
+export const vehicleType = pgEnum('vehicleType', ['bus'])
+
+export const vehicles = pgTable('vehicles', {
+  id: text('id').primaryKey(),
+  type: vehicleType('type').notNull(),
+  routeId: text('routeId').notNull(),
+  lat: doublePrecision('lat').notNull(),
+  lon: doublePrecision('lon').notNull(),
+  bearing: doublePrecision('bearing').notNull(),
+  timestamp: bigint('timestamp', { mode: 'number' }).notNull(),
 })

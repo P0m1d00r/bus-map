@@ -15,6 +15,20 @@
       "when": 1790519869990,
       "tag": "0001_windy_vermin",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796845378439,
+      "tag": "0002_quick_molly_hayes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796846177830,
+      "tag": "0003_graceful_silver_sable",
+      "breakpoints": true
     }
   ]
 }
