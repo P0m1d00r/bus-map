@@ -1,1 +1,0 @@
-ALTER TABLE "vehicles" RENAME COLUMN "tripId" TO "routeId";

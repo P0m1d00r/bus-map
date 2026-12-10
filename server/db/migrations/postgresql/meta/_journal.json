@@ -5,29 +5,8 @@
     {
       "idx": 0,
       "version": "7",
-      "when": 1790519077097,
-      "tag": "0000_dry_serpent_society",
-      "breakpoints": true
-    },
-    {
-      "idx": 1,
-      "version": "7",
-      "when": 1790519869990,
-      "tag": "0001_windy_vermin",
-      "breakpoints": true
-    },
-    {
-      "idx": 2,
-      "version": "7",
-      "when": 1796845378439,
-      "tag": "0002_quick_molly_hayes",
-      "breakpoints": true
-    },
-    {
-      "idx": 3,
-      "version": "7",
-      "when": 1796846177830,
-      "tag": "0003_graceful_silver_sable",
+      "when": 1796944230322,
+      "tag": "0000_huge_toad",
       "breakpoints": true
     }
   ]
